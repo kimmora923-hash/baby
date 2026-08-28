@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Cards</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Universal Selector */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4ff;
+    color: #1f2937;
+    padding: 30px;
+}
+
+/* Grouping Selector */
+h1,
+h2,
+p {
+    margin-bottom: 12px;
+}
+
+/* Class Selector */
+.course-card {
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    width: 30%;
+    box-shadow: 0 4px 12px #0002;
+}
+
+/* ID Selector */
+#courses {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Descendant Selector */
+#courses .course-title {
+    color: #2563eb;
+}
+
+/* Child Selector */
+#courses > .course-card {
+    border-top: 5px solid #2563eb;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+/* Class Selector */
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.lecturer {
+    color: #64748b;
+    font-size: 14px;
+}
+
+header {
+    text-align: center;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Web Development Courses</h1>
+        <p>Choose your favorite course and start learning today.</p>
+    </header>
+
+    <section id="courses">
+        <div class="course-card">
+            <h2 class="course-title">HTML</h2>
+            <p>Learn how to build the structure of web pages.</p>
+            <p class="lecturer">Lecturer: Mr. Dara</p>
+            <input type="text" placeholder="Write a note">
+            <button class="btn">Learn More</button>
+        </div>
+
+        <div class="course-card">
+            <h2 class="course-title">CSS</h2>
+            <p>Learn CSS selectors, layouts, colors, and styling.</p>
+            <p class="lecturer">Lecturer: Ms. Sopheak</p>
+            <input type="text" placeholder="Search CSS topic">
+            <button class="btn">Learn More</button>
+        </div>
+
+        <div class="course-card">
+            <h2 class="course-title">JavaScript</h2>
+            <p>Learn programming and create interactive websites.</p>
+            <p class="lecturer">Lecturer: Mr. Vanna</p>
+            <input type="text" placeholder="Write a note">
+            <button class="btn">Learn More</button>
+        </div>
+    </section>
+</body>
+</html>
